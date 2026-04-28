@@ -21,10 +21,12 @@ Count = Scram_word.index(Word)
 Scramb_word = Label(text=Word,padx=10,pady=10,font=("Arial",24))
 
 def checks():
-    if Text_input.get("1.0",END) == answer[Count]:
-        messagebox.showinfo("you right" "thats the correct answer")
+    print(Text_input.get("1.0",END).strip())
+    print(answer[Count].strip())
+    if Text_input.get("1.0",END).strip() == answer[Count].strip():
+        messagebox.showinfo("you right", "thats the correct answer")
     else:
-        messagebox.showerror("you wrong" "that is thy wrong answer")
+        messagebox.showerror("you wrong", "that is thy wrong answer")
 
 check.config(command=checks)
 
